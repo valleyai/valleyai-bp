@@ -7,6 +7,9 @@ on:
       dry:
         description: '1이면 게시 직전까지만(컨테이너 생성)'
         default: '0'
+      force_id:
+        description: '시험용 항목 id (dry=1일 때만)'
+        default: ''
 concurrency:
   group: ug-publish
   cancel-in-progress: false
@@ -24,6 +27,7 @@ jobs:
           IG_USER_ID: ${{ secrets.UG_IG_USER_ID }}
           THREADS_TOKEN: ${{ secrets.UG_THREADS_TOKEN }}
           DRY: ${{ github.event.inputs.dry || '0' }}
+          FORCE_ID: ${{ github.event.inputs.force_id || '' }}
           TZ: Asia/Seoul
         run: python3 ug/q/publish.py
       - name: save status

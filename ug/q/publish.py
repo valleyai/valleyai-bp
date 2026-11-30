@@ -15,6 +15,7 @@ IGT, IGU, THT = os.environ.get('IG_TOKEN', ''), os.environ.get('IG_USER_ID', '')
 IGB, THB = 'https://graph.facebook.com/v23.0', 'https://graph.threads.net/v1.0'
 IG_DAILY, IG_GAP, TH_GAP = 4, 120, 40
 DRY = os.environ.get('DRY') == '1'
+FORCE = os.environ.get('FORCE_ID', '')  # 시험용: 이 항목을 지금 예정인 것처럼 취급(DRY와 함께만)
 now = datetime.datetime.now(KST)
 log = []
 def say(*a): s = ' '.join(str(x) for x in a); print(s); log.append(s)
@@ -134,6 +135,8 @@ for ch, (recent_f, post_f, ready) in CH.items():
     for it in sched['items']:
         if ch not in it.get('channels', []) or status.get(it['id'], {}).get(ch): continue
         a = at_of(it)
+        if DRY and FORCE and it['id'] == FORCE: todo.append(it); continue
+        if DRY and FORCE: continue
         if a > now: continue
         if (now - a).total_seconds() / 3600 > it.get('maxLateH', 6):
             status.setdefault(it['id'], {})[ch] = {'state': 'missed', 'at': now.strftime('%m-%d %H:%M')}; say(ch, it['id'], 'missed'); continue
@@ -145,7 +148,8 @@ for ch, (recent_f, post_f, ready) in CH.items():
     dup = next((m for t, m in rec if fl and first_line(m.get('caption') or m.get('text')) == fl), None)
     if dup:
         status.setdefault(it['id'], {})[ch] = {'state': 'done', 'url': dup.get('permalink', ''), 'note': '이미 올라가 있음(중복 방지)', 'at': now.strftime('%m-%d %H:%M')}; say(ch, it['id'], 'already posted'); continue
-    if ch == 'instagram':
+    if DRY: pass
+    elif ch == 'instagram':
         today = [t for t, m in rec if t.date() == now.date()]
         if len(today) >= IG_DAILY: say(ch, it['id'], f'오늘 {len(today)}개 → 상한'); continue
         if rec and (now - rec[0][0]).total_seconds() / 60 < IG_GAP: say(ch, it['id'], f'직전 {rec[0][0]:%H:%M} → 간격 대기'); continue
