@@ -1,0 +1,35 @@
+name: ug-publish
+on:
+  schedule:
+    - cron: '*/20 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: '1이면 게시 직전까지만(컨테이너 생성)'
+        default: '0'
+concurrency:
+  group: ug-publish
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: publish due items
+        env:
+          IG_TOKEN: ${{ secrets.UG_IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.UG_IG_USER_ID }}
+          THREADS_TOKEN: ${{ secrets.UG_THREADS_TOKEN }}
+          DRY: ${{ github.event.inputs.dry || '0' }}
+          TZ: Asia/Seoul
+        run: python3 ug/q/publish.py
+      - name: save status
+        run: |
+          git config user.name "ug-publisher"; git config user.email "actions@users.noreply.github.com"
+          if ! git diff --quiet -- ug/q/status.json 2>/dev/null || [ -n "$(git status --porcelain ug/q/status.json)" ]; then
+            git add ug/q/status.json && git commit -qm "ug publish $(date +%m-%d_%H:%M)"
+            for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          fi
