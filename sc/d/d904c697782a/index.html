@@ -40,7 +40,7 @@ h+=`<div class="it">${it.thumb?`<img class="th" src="data:image/jpeg;base64,${it
 document.getElementById('list').innerHTML=h||'<p class="sub">항목 없음</p>'}
 function show(){const now=kst();let up=0,done=0,err=0;for(const it of D.items)for(const c of it.channels){const s=(it.st[c]||{}).state;if(!s)up++;else if(s==='done')done++;else err++}
 const nx=D.items.find(it=>it.channels.some(c=>!(it.st[c]||{}).state)&&it.at>=now);
-document.getElementById('meta').textContent=`게시기 마지막 실행: ${D.run} · KST 08~24시 20분마다 · 인스타 하루 4개·2시간 간격`;
+document.getElementById('meta').textContent=`게시기 마지막 실행: ${D.run} · KST 08~22시 짝수 시각 :20·:50 · 인스타 하루 5개·100분 간격`;
 document.getElementById('stats').innerHTML=`<div><b>${up}</b><span>남은 게시(채널별)</span></div><div><b>${done}</b><span>게시됨</span></div><div><b>${err}</b><span>오류·놓침</span></div><div><b>${nx?nx.at.slice(5).replace('T',' '):'-'}</b><span>다음 게시</span></div>`;
 document.getElementById('log').textContent=(D.log||[]).join('\n');document.getElementById('f').hidden=true;document.getElementById('app').hidden=false;render();
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===b));F=b.dataset.f;render()})}
