@@ -16,7 +16,7 @@ body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 -apple-system,B
 .p.done{color:var(--ok);border-color:var(--ok)}.p.error{color:var(--bad);border-color:var(--bad)}.p.missed{color:var(--warn);border-color:var(--warn)}
 .log{font-size:11px;color:var(--mut);white-space:pre-wrap;border-top:1px solid var(--bd);margin-top:24px;padding-top:10px}
 form{display:flex;gap:8px;margin-top:20px}input{flex:1;padding:10px;border:1px solid var(--bd);border-radius:8px;background:none;color:var(--fg);font-size:15px}
-button.go{padding:10px 16px;border:0;border-radius:8px;background:var(--fg);color:var(--bg);font-size:15px}
+form[hidden],[hidden]{display:none!important}button.go{padding:10px 16px;border:0;border-radius:8px;background:var(--fg);color:var(--bg);font-size:15px}
 </style></head><body><div class="wrap">
 <h1>우리궁합 예약 게시판</h1><div class="meta" id="meta">비밀번호를 넣으면 보여요.</div>
 <form id="f"><input id="pw" type="password" placeholder="비밀번호" autocomplete="current-password"><button class="go">열기</button></form>
