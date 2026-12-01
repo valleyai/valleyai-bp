@@ -1,77 +1,182 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
-<title>청담온한의원 | 모바일 홈페이지 시안</title>
+<title>청담온한의원 | 강남 논현동 · 모바일 홈페이지 시안</title>
 <style>
-:root{--ink:#3d3128;--acc:#8c6a46;--bg:#f8f5f0;--line:#e2e5ea}
+:root{--bg:#f2efe9;--ink:#2b2926;--rule:#cdc6ba;--soft:#e5dfd4;--mute:#6f6a62;--tan:#a8957a}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;background:#e9ebee;color:#1c1f24;-webkit-font-smoothing:antialiased;word-break:keep-all}
-.wrap{max-width:430px;margin:0 auto;background:var(--bg);min-height:100vh;padding-bottom:84px}
-.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:13px 18px;background:#fff;border-bottom:1px solid var(--line)}
-.logo{font-size:17px;font-weight:800;letter-spacing:-.4px;color:var(--ink)}.logo small{display:block;font-size:11px;font-weight:500;color:#7a828c;letter-spacing:0;margin-top:1px}
-.top a{font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;border:1.5px solid var(--ink);border-radius:6px;padding:7px 11px}
-.ph{background:#fff;line-height:0}.ph img{width:100%;height:250px;object-fit:cover;display:block}
-.ph.contain{background:#fff;padding:18px 0}.ph.contain img{height:200px;object-fit:contain}
-.ph.type{background:var(--ink);color:#fff;line-height:1.3;padding:46px 22px 40px}.ph.type b{display:block;font-size:30px;font-weight:800;letter-spacing:-.8px}.ph.type span{display:block;margin-top:8px;font-size:14px;opacity:.75}
-.hero{padding:22px 20px 6px;background:#fff}
-.eyebrow{font-size:12px;font-weight:700;color:var(--acc);letter-spacing:.2px}
-h1{font-size:27px;line-height:1.3;font-weight:800;letter-spacing:-.8px;color:var(--ink);margin:6px 0 8px}
-.lead{font-size:14px;line-height:1.6;color:#4d5560}
-.notice{margin:14px 0 0;display:flex;gap:10px;align-items:center;font-size:13.5px;font-weight:600;color:var(--ink);border-top:2px solid var(--ink);padding:12px 0 4px}
-.notice b{font-size:11.5px;color:#fff;background:var(--ink);border-radius:4px;padding:3px 7px;font-weight:700}
-.cta{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:16px 20px 22px;background:#fff}
-.btn{display:flex;align-items:center;justify-content:center;height:52px;border-radius:8px;font-size:15.5px;font-weight:800;text-decoration:none}
-.btn.p{background:var(--ink);color:#fff}.btn.o{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
-.sec{padding:30px 20px 4px}
-.no{font-size:12px;font-weight:800;color:var(--acc);letter-spacing:.5px}
-h2{font-size:22px;font-weight:800;letter-spacing:-.6px;color:var(--ink);margin:4px 0 14px}
-.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{font-size:13px;font-weight:600;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:6px;padding:7px 10px}
-.items{list-style:none;margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:10px}
-.items li{display:flex;gap:12px;align-items:center;padding:13px 14px;font-size:14.5px;font-weight:600;border-top:1px solid var(--line)}.items li:first-child{border-top:0}
-.items i{font-style:normal;font-size:12px;font-weight:800;color:var(--acc);width:20px}
-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
-th,td{padding:12px 14px;border-top:1px solid var(--line);font-size:14.5px;text-align:left}tr:first-child th,tr:first-child td{border-top:0}
-th{width:56px;color:var(--ink);font-weight:800}td{font-weight:600;font-variant-numeric:tabular-nums}td small{display:block;font-size:12px;font-weight:500;color:#7a828c;margin-top:2px}
-.off{color:#a1a8b0}.tbd{color:#a1a8b0;font-weight:500;border-bottom:1px dashed #b9bfc6}
-.hnote{font-size:12px;color:#7a828c;margin-top:8px}
-.addr{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px}
-.addr b{display:block;font-size:15.5px;font-weight:800;color:var(--ink);line-height:1.45}
-.addr ul{margin:10px 0 0 16px;font-size:13.5px;line-height:1.7;color:#4d5560}
-.addr a{display:flex;align-items:center;justify-content:center;margin-top:14px;height:46px;border-radius:8px;background:var(--bg);color:var(--ink);font-weight:800;font-size:14.5px;text-decoration:none;border:1px solid var(--line)}
-.gal{display:grid;grid-template-columns:1fr 1fr;gap:6px}.gal img{width:100%;height:130px;object-fit:cover;border-radius:6px;display:block}.gal img:first-child{grid-column:1/3;height:190px}
-form{background:var(--ink);color:#fff;border-radius:12px;padding:20px 16px}
-form p{font-size:13px;opacity:.8;margin-bottom:12px;line-height:1.5}
-label{display:block;font-size:12.5px;font-weight:700;margin:10px 0 5px;opacity:.9}
-input,textarea{width:100%;border:0;border-radius:6px;padding:12px;font:inherit;font-size:14.5px;background:#fff;color:#1c1f24}textarea{height:84px;resize:none}
-.agree{display:flex;gap:8px;align-items:flex-start;font-size:12px;opacity:.85;margin:12px 0 14px;line-height:1.5}.agree input{width:auto;margin-top:2px}
-form button{width:100%;height:50px;border:0;border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:15.5px;font-weight:800}
-.legal{margin:30px 20px 0;padding:14px 0 0;border-top:1px solid var(--line);font-size:12px;line-height:1.6;color:#7a828c}
-.legal b{color:#4d5560}
-.dock{position:fixed;left:0;right:0;bottom:0;z-index:9;display:flex;justify-content:center;background:#fff;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
-.dock div{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;max-width:406px}
-.dock a{display:flex;align-items:center;justify-content:center;height:50px;border-radius:8px;font-weight:800;font-size:15px;text-decoration:none}
-.dock .c{background:var(--ink);color:#fff}.dock .r{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
+html{scroll-behavior:smooth}
+body{font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;background:#e4e1db;color:var(--ink);-webkit-font-smoothing:antialiased;word-break:keep-all}
+.my{font-family:"Noto Serif KR","Nanum Myeongjo","NanumMyeongjo","AppleMyungjo","Batang","Apple SD Gothic Neo",serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:430px;margin:0 auto;background:var(--bg);min-height:100vh;padding-bottom:74px}
+/* header */
+.hd{position:sticky;top:0;z-index:6;background:var(--bg);height:66px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;border-bottom:1px solid var(--rule)}
+.hd .nm{display:flex;flex-direction:column;align-items:flex-start}
+.hd .nm b{font-size:20px;font-weight:700;letter-spacing:-.01em;line-height:1.1}
+.hd .nm small{font-size:10.5px;letter-spacing:.3em;color:var(--mute);margin-top:4px}
+.hd .r{display:flex;align-items:center;gap:18px}
+.hd .r a{font-size:12px;color:var(--mute);letter-spacing:.06em}
+.burger{width:30px;height:20px;display:flex;flex-direction:column;justify-content:space-between}.burger i{height:2.4px;background:var(--ink)}
+/* framed column with ruled cells */
+.frame{margin:0 16px;border-left:1px solid var(--rule);border-right:1px solid var(--rule)}
+.cell{border-bottom:1px solid var(--rule);padding:44px 22px;text-align:center}
+.cell.hero{padding:70px 22px 26px}
+.hero .no{font-size:11.5px;letter-spacing:.34em;color:var(--mute)}
+.hero h1{font-size:33px;line-height:1.42;font-weight:600;margin-top:26px;letter-spacing:-.02em}
+.hero .rule{width:1px;height:58px;background:var(--rule);margin:34px auto 0}
+.hero .cap{font-size:14px;margin-top:16px;padding-top:0}
+.cell h2{font-size:21px;line-height:1.5;font-weight:600;letter-spacing:-.01em}
+.cell p.b{font-size:14.5px;line-height:1.95;color:#4a4640;margin-top:20px}
+.cell .more{display:inline-block;margin-top:24px;font-size:14px;font-weight:500}
+.cell .more:after{content:" +"}
+.pair{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--rule)}
+.pair>div{padding:12px 12px 16px;text-align:center}
+.pair>div+div{border-left:1px solid var(--rule)}
+.ph{aspect-ratio:1/1;border:1px dashed #b9b1a4;display:flex;align-items:center;justify-content:center;font-size:12px;color:#9c958a;line-height:1.5;background:repeating-linear-gradient(135deg,transparent 0 9px,rgba(0,0,0,.025) 9px 10px)}
+.pair .cap{font-size:14px;margin-top:12px}
+.sub{font-size:12.5px;color:var(--mute);margin-top:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--rule)}
+.grid>div{padding:28px 10px 24px;text-align:center;border-top:1px solid var(--rule)}
+.grid>div:nth-child(2n){border-left:1px solid var(--rule)}
+.grid>div:nth-child(-n+2){border-top:0}
+.ic{width:84px;height:84px;border-radius:50%;background:var(--soft);margin:0 auto;display:flex;align-items:center;justify-content:center;font-size:34px;color:#5d554a}
+.grid .t{font-size:15px;margin-top:16px;line-height:1.4}
+.grid .t small{display:block;font-size:11.5px;color:var(--mute);margin-top:3px;font-family:"Pretendard",-apple-system,"Apple SD Gothic Neo",sans-serif}
+.grid .call .ic{background:var(--ink);color:var(--bg);font-size:15px;letter-spacing:.06em}
+.tbd{display:inline-block;color:#9c958a;border-bottom:1px dashed #b3ab9e;padding-bottom:1px}
+/* form cell */
+form{text-align:left;margin-top:26px}
+label{display:block;font-size:13px;color:var(--mute);margin:14px 0 6px}
+input,textarea{width:100%;border:1px solid var(--rule);background:#faf8f4;padding:12px;font:inherit;font-size:14.5px;color:var(--ink);border-radius:0}
+textarea{height:80px;resize:none}
+.agree{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:var(--mute);margin:14px 0 18px;line-height:1.55}.agree input{width:auto;margin-top:2px}
+form button{width:100%;height:52px;border:0;background:var(--ink);color:var(--bg);font:inherit;font-size:15px;letter-spacing:.06em}
+/* location (label/value) */
+.loc{text-align:left}
+.loc h2{text-align:center}
+.kv{margin-top:26px}
+.kv div{display:flex;gap:12px;padding:8px 0;font-size:15px;line-height:1.6}
+.kv dt{flex:none;width:64px;font-weight:600}
+.kv dd{color:#3e3a35}
+.big{display:flex;align-items:baseline;gap:10px;margin-top:22px;border-top:1px solid var(--rule);padding-top:20px}
+.big span{font-size:14px;font-weight:600}
+.big a{font-size:29px;letter-spacing:.02em}
+.dir{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:22px;border:1px solid var(--rule)}
+.dir a,.dir button{display:flex;align-items:center;justify-content:center;height:50px;font:inherit;font-size:14px;background:transparent;border:0;color:var(--ink);cursor:pointer}
+.dir>*+*{border-left:1px solid var(--rule)}
+/* tan info band (보조 레퍼런스) */
+.band{background:var(--tan);color:#fff;padding:40px 24px 34px;margin-top:40px}
+.band h4{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:700;margin-top:30px}
+.band h4:first-child{margin-top:0}
+.band dl{margin-top:12px}
+.band dl div{display:flex;padding:6px 0;font-size:14px}
+.band dt{width:104px;flex:none;opacity:.78}
+.band dd{font-weight:600;font-variant-numeric:tabular-nums}
+.band .tbd{color:#fff;opacity:.8;border-bottom-color:rgba(255,255,255,.7);font-weight:400}
+.band .ln{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.35);font-size:12px;line-height:1.8;opacity:.9}
+/* bottom tab bar */
+.tab{position:fixed;left:50%;transform:translateX(-50%);bottom:0;z-index:9;width:100%;max-width:430px;display:grid;grid-template-columns:repeat(4,1fr);background:var(--bg);border-top:1px solid var(--rule);padding-bottom:env(safe-area-inset-bottom)}
+.tab a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:70px;font-size:14px}
+.tab a+a{border-left:1px solid var(--rule)}
 </style></head><body><div class="wrap">
-<header class="top"><div class="logo">청담온한의원<small>강남구 논현동</small></div><a href="tel:025417003">전화</a></header>
-<div class="ph type"><b>청담온한의원</b><span>강남구 논현동</span></div>
-<section class="hero"><p class="eyebrow">강남구 논현동 · 2026년 11월 개설</p>
-<h1>청담온한의원</h1>
-<p class="lead">진료과목, 진료시간, 오시는 길을 한 화면에서 확인하실 수 있습니다.</p>
-</section>
-<div class="cta"><a class="btn p" href="tel:025417003">전화 예약</a><a class="btn o" href="#ask">문의 남기기</a></div>
-<section class="sec"><p class="no">01</p><h2>진료과목</h2><div class="chips"><span>한방내과</span><span>한방부인과</span><span>한방신경정신과</span><span>한방재활의학과</span><span>사상체질과</span><span>침구과</span></div></section>
-<section class="sec"><p class="no">02</p><h2>진료시간</h2><table><tr><th>월</th><td><span class="tbd">확인 후 기입</span></td></tr><tr><th>화</th><td><span class="tbd">확인 후 기입</span></td></tr><tr><th>수</th><td><span class="tbd">확인 후 기입</span></td></tr><tr><th>목</th><td><span class="tbd">확인 후 기입</span></td></tr><tr><th>금</th><td><span class="tbd">확인 후 기입</span></td></tr><tr><th>토</th><td><span class="tbd">확인 후 기입</span></td></tr><tr><th>일</th><td><span class="tbd">확인 후 기입</span></td></tr></table><p class="hnote">공휴일 진료와 접수 마감 시간은 전화로 확인해 주세요.</p></section>
-<section class="sec"><p class="no">03</p><h2>오시는 길</h2><div class="addr"><b>서울 강남구 도산대로 326 대동타워 11층 1101호</b><a href="https://m.place.naver.com/hospital/1727555710/location" target="_blank" rel="noopener">네이버 지도에서 길찾기</a></div></section>
 
-<section class="sec" id="ask"><p class="no">04</p><h2>예약·문의</h2><form onsubmit="alert('시안 화면입니다. 실제 접수는 연결 후 동작합니다.');return false">
-<p>이름과 연락처를 남기시면 진료시간 안에 병원에서 연락드립니다.</p>
-<label>이름</label><input placeholder="홍길동">
-<label>연락처</label><input type="tel" placeholder="010-0000-0000">
-<label>희망 날짜·문의 내용</label><textarea placeholder="예) 토요일 오전 방문 가능할까요?"></textarea>
-<div class="agree"><input type="checkbox"><span>문의 응대를 위한 개인정보(이름·연락처) 수집·이용에 동의합니다.</span></div>
-<button>문의 보내기</button></form></section>
-<div class="legal"><b>청담온한의원</b> · 서울 강남구 도산대로 326 대동타워 11층 1101호 · 대표전화 02-541-7003<br>
-의료광고 심의 기준에 맞춰 검수 후 게시합니다.<br>이 화면은 네이버 플레이스 등 공개 정보로 만든 비공개 시안입니다. 제작 밸리에이아이</div>
+<header class="hd">
+  <div class="nm my"><b>청담온한의원</b><small>江南 · 論峴洞</small></div>
+  <div class="r"><a href="tel:025417003">전화</a><span class="burger" aria-label="메뉴"><i></i><i></i><i></i></span></div>
+</header>
+
+<div class="frame">
+  <section class="cell hero">
+    <p class="no">KOREAN MEDICINE · GANGNAM</p>
+    <h1 class="my">도산대로 326,<br>11층의 한의원</h1>
+    <div class="rule"></div>
+    <p class="cap my">2026년 11월 개설 · 강남구 논현동</p>
+  </section>
+
+  <section class="cell">
+    <h2 class="my">청담온한의원입니다.</h2>
+    <p class="b my">도산대로 대동타워 11층에서 진료합니다.<br>압구정로데오역 5번 출구에서<br>걸어서 오실 수 있는 거리입니다.</p>
+    <a class="more my" href="#loc">오시는 길</a>
+  </section>
+
+  <div class="pair">
+    <div><div class="ph">원내 사진<br>확인 후 기입</div><p class="cap my">대기실</p></div>
+    <div><div class="ph">원내 사진<br>확인 후 기입</div><p class="cap my">진료실</p></div>
+  </div>
+
+  <section class="cell" style="border-bottom:1px solid var(--rule)">
+    <h2 class="my">진료과목</h2>
+    <p class="sub">건강보험심사평가원 등록 진료과목 기준</p>
+  </section>
+  <div class="grid my">
+    <div><div class="ic">象</div><p class="t">사상체질과</p></div>
+    <div><div class="ic">鍼</div><p class="t">침구과</p></div>
+    <div><div class="ic">內</div><p class="t">한방내과</p></div>
+    <div><div class="ic">婦</div><p class="t">한방부인과</p></div>
+    <div><div class="ic">神</div><p class="t">한방신경정신과</p></div>
+    <div><div class="ic">膚</div><p class="t">한방안·이비인후·피부과</p></div>
+    <div><div class="ic">活</div><p class="t">한방재활의학과</p></div>
+    <div class="call"><a href="tel:025417003"><div class="ic">문의</div><p class="t">진료 문의<small>02-541-7003</small></p></a></div>
+  </div>
+
+  <section class="cell">
+    <h2 class="my">처음 오시는 분께</h2>
+    <p class="b my">진료 요일과 시간은 병원 확인 후<br>이 자리에 안내합니다.<br>방문 전 전화로 진료 가능 시간을<br>먼저 확인해 주세요.</p>
+    <a class="more my" href="tel:025417003">전화 문의</a>
+  </section>
+
+  <section class="cell" id="ask">
+    <h2 class="my">예약 · 문의 남기기</h2>
+    <p class="b my">이름과 연락처를 남겨 주시면<br>진료시간 안에 한의원에서 연락드립니다.</p>
+    <form onsubmit="alert('시안 화면입니다. 실제 접수는 연결 후 동작합니다.');return false">
+      <label>이름</label><input placeholder="홍길동">
+      <label>연락처</label><input type="tel" placeholder="010-0000-0000">
+      <label>문의 내용</label><textarea placeholder="예) 평일 저녁에도 진료하시나요?"></textarea>
+      <div class="agree"><input type="checkbox"><span>문의 응대를 위한 개인정보(이름·연락처) 수집·이용에 동의합니다.</span></div>
+      <button class="my">문의 보내기</button>
+    </form>
+  </section>
+
+  <section class="cell loc" id="loc">
+    <h2 class="my">오시는 길</h2>
+    <dl class="kv my">
+      <div><dt>주소</dt><dd>서울 강남구 도산대로 326<br>대동타워 11층 1101호 (논현동)</dd></div>
+      <div><dt>지하철</dt><dd>수인분당선 압구정로데오역<br>5번 출구에서 약 550m</dd></div>
+      <div><dt>주차</dt><dd><span class="tbd">확인 후 기입</span></dd></div>
+      <div><dt>진료시간</dt><dd><span class="tbd">확인 후 기입</span></dd></div>
+    </dl>
+    <div class="big my"><span>문의전화</span><a href="tel:025417003">02. 541. 7003</a></div>
+    <div class="dir my">
+      <a href="https://map.naver.com/p/entry/place/1727555710" target="_blank" rel="noopener">네이버 지도 ↗</a>
+      <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText('서울 강남구 도산대로 326 대동타워 11층 1101호');this.textContent='복사됨'">주소 복사</button>
+    </div>
+  </section>
 </div>
-<nav class="dock"><div><a class="c" href="tel:025417003">전화하기</a><a class="r" href="https://m.place.naver.com/hospital/1727555710/location" target="_blank" rel="noopener">길찾기</a></div></nav>
+
+<footer class="band">
+  <h4><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>고객지원</h4>
+  <dl>
+    <div><dt>대표번호</dt><dd>02-541-7003</dd></div>
+    <div><dt>대표자</dt><dd><span class="tbd">확인 후 기입</span></dd></div>
+    <div><dt>사업자등록번호</dt><dd><span class="tbd">확인 후 기입</span></dd></div>
+  </dl>
+  <h4><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>진료시간 안내</h4>
+  <dl>
+    <div><dt>평일</dt><dd><span class="tbd">확인 후 기입</span></dd></div>
+    <div><dt>토요일</dt><dd><span class="tbd">확인 후 기입</span></dd></div>
+    <div><dt>점심시간</dt><dd><span class="tbd">확인 후 기입</span></dd></div>
+  </dl>
+  <h4><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>오시는 길</h4>
+  <dl><div><dd style="font-weight:500">서울 강남구 도산대로 326 대동타워 11층 1101호</dd></div></dl>
+  <p class="ln">의료광고 심의 기준에 맞춰 검수 후 게시합니다.<br>이 화면은 네이버 플레이스·건강보험심사평가원에 공개된 정보로 만든 비공개 시안입니다. 제작 밸리에이아이</p>
+</footer>
+</div>
+
+<nav class="tab my">
+  <a href="tel:025417003"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2b2926" stroke-width="1.6"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>전화 상담</a>
+  <a href="#ask"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2b2926" stroke-width="1.6"><rect x="4" y="4" width="16" height="16"/><path d="M8 9h8M8 12h8M8 15h5"/></svg>문의 남기기</a>
+  <a href="#loc"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2b2926" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>오시는 길</a>
+  <a href="https://m.place.naver.com/hospital/1727555710/home" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2b2926" stroke-width="1.6"><rect x="4" y="4" width="16" height="16"/><path d="M9 16V8l6 8V8"/></svg>플레이스</a>
+</nav>
 </body></html>
