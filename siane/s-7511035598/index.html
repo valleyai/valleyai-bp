@@ -1,77 +1,135 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
-<title>강북제일의원 | 모바일 홈페이지 시안</title>
+<title>강북제일의원 | 강북구 미아동 · 모바일 홈페이지 시안</title>
 <style>
-:root{--ink:#13403f;--acc:#1f8a7a;--bg:#f3f7f6;--line:#e2e5ea}
+:root{--g:#1f4a3d;--g2:#173a30;--c:#ad643c;--ink:#1d211f;--mid:#59605c;--sub:#8b918d;--line:#e3e6e3;--soft:#f4f6f4}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;background:#e9ebee;color:#1c1f24;-webkit-font-smoothing:antialiased;word-break:keep-all}
-.wrap{max-width:430px;margin:0 auto;background:var(--bg);min-height:100vh;padding-bottom:84px}
-.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:13px 18px;background:#fff;border-bottom:1px solid var(--line)}
-.logo{font-size:17px;font-weight:800;letter-spacing:-.4px;color:var(--ink)}.logo small{display:block;font-size:11px;font-weight:500;color:#7a828c;letter-spacing:0;margin-top:1px}
-.top a{font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;border:1.5px solid var(--ink);border-radius:6px;padding:7px 11px}
-.ph{background:#fff;line-height:0}.ph img{width:100%;height:250px;object-fit:cover;display:block}
-.ph.contain{background:#fff;padding:18px 0}.ph.contain img{height:200px;object-fit:contain}
-.ph.type{background:var(--ink);color:#fff;line-height:1.3;padding:46px 22px 40px}.ph.type b{display:block;font-size:30px;font-weight:800;letter-spacing:-.8px}.ph.type span{display:block;margin-top:8px;font-size:14px;opacity:.75}
-.hero{padding:22px 20px 6px;background:#fff}
-.eyebrow{font-size:12px;font-weight:700;color:var(--acc);letter-spacing:.2px}
-h1{font-size:27px;line-height:1.3;font-weight:800;letter-spacing:-.8px;color:var(--ink);margin:6px 0 8px}
-.lead{font-size:14px;line-height:1.6;color:#4d5560}
-.notice{margin:14px 0 0;display:flex;gap:10px;align-items:center;font-size:13.5px;font-weight:600;color:var(--ink);border-top:2px solid var(--ink);padding:12px 0 4px}
-.notice b{font-size:11.5px;color:#fff;background:var(--ink);border-radius:4px;padding:3px 7px;font-weight:700}
-.cta{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:16px 20px 22px;background:#fff}
-.btn{display:flex;align-items:center;justify-content:center;height:52px;border-radius:8px;font-size:15.5px;font-weight:800;text-decoration:none}
-.btn.p{background:var(--ink);color:#fff}.btn.o{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
-.sec{padding:30px 20px 4px}
-.no{font-size:12px;font-weight:800;color:var(--acc);letter-spacing:.5px}
-h2{font-size:22px;font-weight:800;letter-spacing:-.6px;color:var(--ink);margin:4px 0 14px}
-.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{font-size:13px;font-weight:600;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:6px;padding:7px 10px}
-.items{list-style:none;margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:10px}
-.items li{display:flex;gap:12px;align-items:center;padding:13px 14px;font-size:14.5px;font-weight:600;border-top:1px solid var(--line)}.items li:first-child{border-top:0}
-.items i{font-style:normal;font-size:12px;font-weight:800;color:var(--acc);width:20px}
-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
-th,td{padding:12px 14px;border-top:1px solid var(--line);font-size:14.5px;text-align:left}tr:first-child th,tr:first-child td{border-top:0}
-th{width:56px;color:var(--ink);font-weight:800}td{font-weight:600;font-variant-numeric:tabular-nums}td small{display:block;font-size:12px;font-weight:500;color:#7a828c;margin-top:2px}
-.off{color:#a1a8b0}.tbd{color:#a1a8b0;font-weight:500;border-bottom:1px dashed #b9bfc6}
-.hnote{font-size:12px;color:#7a828c;margin-top:8px}
-.addr{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px}
-.addr b{display:block;font-size:15.5px;font-weight:800;color:var(--ink);line-height:1.45}
-.addr ul{margin:10px 0 0 16px;font-size:13.5px;line-height:1.7;color:#4d5560}
-.addr a{display:flex;align-items:center;justify-content:center;margin-top:14px;height:46px;border-radius:8px;background:var(--bg);color:var(--ink);font-weight:800;font-size:14.5px;text-decoration:none;border:1px solid var(--line)}
-.gal{display:grid;grid-template-columns:1fr 1fr;gap:6px}.gal img{width:100%;height:130px;object-fit:cover;border-radius:6px;display:block}.gal img:first-child{grid-column:1/3;height:190px}
-form{background:var(--ink);color:#fff;border-radius:12px;padding:20px 16px}
-form p{font-size:13px;opacity:.8;margin-bottom:12px;line-height:1.5}
-label{display:block;font-size:12.5px;font-weight:700;margin:10px 0 5px;opacity:.9}
-input,textarea{width:100%;border:0;border-radius:6px;padding:12px;font:inherit;font-size:14.5px;background:#fff;color:#1c1f24}textarea{height:84px;resize:none}
-.agree{display:flex;gap:8px;align-items:flex-start;font-size:12px;opacity:.85;margin:12px 0 14px;line-height:1.5}.agree input{width:auto;margin-top:2px}
-form button{width:100%;height:50px;border:0;border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:15.5px;font-weight:800}
-.legal{margin:30px 20px 0;padding:14px 0 0;border-top:1px solid var(--line);font-size:12px;line-height:1.6;color:#7a828c}
-.legal b{color:#4d5560}
-.dock{position:fixed;left:0;right:0;bottom:0;z-index:9;display:flex;justify-content:center;background:#fff;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+body{font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;background:#e8ebe9;color:var(--ink);-webkit-font-smoothing:antialiased;word-break:keep-all;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:430px;margin:0 auto;background:#fff;min-height:100vh;padding-bottom:86px}
+/* logo */
+.logo{padding:40px 0 0;text-align:center}
+.logo .sq{display:inline-grid;grid-template-columns:1fr 1fr;gap:2px;width:30px}
+.logo .sq i{height:14px;background:var(--g)}.logo .sq i:nth-child(2){background:var(--c)}.logo .sq i:nth-child(3){background:#d9ddd9}
+.logo b{display:block;margin-top:8px;font-size:17px;font-weight:800;letter-spacing:-.04em;color:var(--g)}
+.logo small{display:block;margin-top:3px;font-size:8.5px;color:var(--sub);letter-spacing:.02em}
+/* head copy */
+.head{text-align:center;padding:48px 20px 0}
+.eb{font-size:11px;font-weight:700;letter-spacing:.32em;color:var(--c)}
+.head h1{margin-top:16px;font-size:27px;line-height:1.38;font-weight:300;letter-spacing:-.05em}
+.head h1 b{font-weight:800;color:var(--g);background:linear-gradient(transparent 82%,#eadfd6 82%)}
+.head p{margin-top:16px;font-size:13.5px;color:var(--mid)}
+.head p i{font-style:normal;color:#b9beba;margin:0 4px}
+/* two cards */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:9px;padding:20px 20px 16px}
+.card{background:#fff;border-radius:8px;box-shadow:0 8px 26px rgba(20,40,32,.09);padding:20px 14px 14px}
+.card .eb{font-size:9px;letter-spacing:.2em}
+.card h2{margin-top:10px;padding-bottom:14px;border-bottom:1px solid var(--line);font-size:19px;font-weight:800;letter-spacing:-.04em}
+.card h3{margin-top:14px;font-size:12px;font-weight:700}
+.card p{margin-top:5px;font-size:11.5px;color:var(--mid)}
+.card .big{display:block;margin-top:11px;font-size:16px;font-weight:800;color:var(--g);letter-spacing:-.01em}
+.card .btn{display:flex;align-items:center;justify-content:space-between;margin-top:13px;height:42px;padding:0 13px;border-radius:5px;background:var(--g);color:#fff;font-size:13px;font-weight:700}
+.card .btn.c{background:var(--c)}
+.tbd{color:var(--sub);border-bottom:1px dashed #b5bab6;font-weight:500}
+/* type band (replaces photo) */
+.band{margin-top:22px;background:var(--g);color:#fff;text-align:center;padding:40px 20px 36px;position:relative;overflow:hidden}
+.band .flo{display:flex;justify-content:center;gap:14px;font-size:86px;line-height:1;font-weight:800;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1.2px rgba(255,255,255,.55)}
+.band .flo span{position:relative}
+.band .bn{margin-top:4px;font-size:13px;opacity:.75}
+.band .rows{margin-top:24px;font-size:13.5px;line-height:2.1}
+.band .rows b{font-weight:700;margin-right:10px}.band .rows span{opacity:.8}
+.band .rows .tbd{color:#fff;opacity:.75;border-bottom-color:rgba(255,255,255,.6)}
+.upper{background:linear-gradient(#fff 0,#fff 46px,var(--g) 46px)}
+/* sections */
+.sec{padding:52px 20px 0}
+.sec .eb{display:block;text-align:center;font-size:10.5px}
+.sec h2{margin-top:10px;text-align:center;font-size:23px;font-weight:300;letter-spacing:-.05em}
+.sec h2 b{font-weight:800;color:var(--g)}
+.sec .lead{margin-top:10px;text-align:center;font-size:12.5px;line-height:1.6;color:var(--mid)}
+.depts{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.depts div{border:1px solid var(--line);border-radius:8px;padding:16px 14px}
+.depts em{font-style:normal;display:block;font-size:9px;font-weight:700;letter-spacing:.2em;color:var(--c)}
+.depts b{display:block;margin-top:6px;font-size:16px;font-weight:800}
+.depts span{display:block;margin-top:4px;font-size:11.5px;color:var(--sub)}
+.eq{margin-top:22px;border-top:2px solid var(--g)}
+.eq div{display:flex;justify-content:space-between;align-items:center;padding:15px 4px;border-bottom:1px solid var(--line);font-size:14.5px;font-weight:700}
+.eq span{font-size:13px;color:var(--mid);font-weight:600}
+/* hours card (aux) */
+.hcard{margin-top:22px;border:1px solid var(--line);border-radius:12px;padding:18px 16px}
+.hcard h3{font-size:16px;font-weight:800;display:flex;align-items:center;gap:8px}
+.hcard h3:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--c)}
+.hrow{display:flex;justify-content:space-between;align-items:center;padding:13px 10px;font-size:14px;border-bottom:1px solid var(--line)}
+.hrow:last-of-type{border-bottom:0}
+.hrow b{font-weight:700}.hrow.on{background:var(--soft);border-radius:6px;border-bottom:0}
+.hrow.off b,.hrow.off span{color:var(--c)}
+.note{margin-top:12px;background:var(--soft);border-radius:8px;padding:12px 14px;font-size:12px;line-height:1.6;color:var(--mid)}
+/* location (aux) */
+.loc{margin-top:16px}
+.loc dt{margin-top:16px;font-size:12px;font-weight:800;color:var(--g)}
+.loc dd{margin-top:5px;font-size:14px;line-height:1.55;font-weight:600}
+.loc dd small{display:inline-block;margin-right:6px;padding:2px 6px;border-radius:3px;background:#1b9bd7;color:#fff;font-size:10.5px;font-weight:700;vertical-align:1px}
+.mapbtn{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}
+.mapbtn a{height:46px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13.5px;font-weight:800;color:#fff;background:var(--g)}
+.mapbtn a+a{background:var(--c)}
+/* form */
+form{margin-top:22px;background:var(--soft);border-radius:12px;padding:18px 16px}
+label{display:block;font-size:12px;font-weight:700;margin:12px 0 6px;color:var(--mid)}
+input,textarea{width:100%;border:1px solid var(--line);border-radius:6px;background:#fff;padding:12px;font:inherit;font-size:14.5px}
+textarea{height:80px;resize:none}
+.agree{display:flex;gap:8px;margin:12px 0 14px;font-size:11.5px;line-height:1.5;color:var(--mid)}.agree input{width:auto}
+form button{width:100%;height:50px;border:0;border-radius:6px;background:var(--g);color:#fff;font:inherit;font-size:15px;font-weight:800}
+.legal{margin-top:50px;padding:24px 20px;border-top:1px solid var(--line);font-size:11.5px;line-height:1.75;color:var(--sub);text-align:center}
+.legal b{color:var(--mid)}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:9;display:flex;justify-content:center;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line)}
 .dock div{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;max-width:406px}
-.dock a{display:flex;align-items:center;justify-content:center;height:50px;border-radius:8px;font-weight:800;font-size:15px;text-decoration:none}
-.dock .c{background:var(--ink);color:#fff}.dock .r{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
+.dock a{display:flex;align-items:center;justify-content:space-between;height:50px;padding:0 16px;border-radius:6px;background:var(--g);color:#fff;font-size:15px;font-weight:800}
+.dock a+a{background:var(--c)}
 </style></head><body><div class="wrap">
-<header class="top"><div class="logo">강북제일의원<small>강북구 미아동</small></div><a href="tel:0262259936">전화</a></header>
-<div class="ph type"><b>강북제일의원</b><span>강북구 미아동</span></div>
-<section class="hero"><p class="eyebrow">강북구 미아동 · 2026년 11월 개설</p>
-<h1>강북제일의원</h1>
-<p class="lead">진료과목, 진료시간, 오시는 길을 한 화면에서 확인하실 수 있습니다.</p>
-</section>
-<div class="cta"><a class="btn p" href="tel:0262259936">전화 예약</a><a class="btn o" href="#ask">문의 남기기</a></div>
-<section class="sec"><p class="no">01</p><h2>진료과목</h2><div class="chips"><span>내과</span><span>가정의학과</span><span>정형외과</span><span>신경과</span><span>이비인후과</span><span>비뇨의학과</span></div></section>
-<section class="sec"><p class="no">02</p><h2>진료시간</h2><table><tr><th>월</th><td><span class="tbd">확인 후 기입</span></td></tr><tr><th>화</th><td><span class="tbd">확인 후 기입</span></td></tr><tr><th>수</th><td><span class="tbd">확인 후 기입</span></td></tr><tr><th>목</th><td><span class="tbd">확인 후 기입</span></td></tr><tr><th>금</th><td><span class="tbd">확인 후 기입</span></td></tr><tr><th>토</th><td><span class="tbd">확인 후 기입</span></td></tr><tr><th>일</th><td><span class="tbd">확인 후 기입</span></td></tr></table><p class="hnote">공휴일 진료와 접수 마감 시간은 전화로 확인해 주세요.</p></section>
-<section class="sec"><p class="no">03</p><h2>오시는 길</h2><div class="addr"><b>서울 강북구 도봉로 128 2·3층</b><a href="https://m.place.naver.com/hospital/1774647411/location" target="_blank" rel="noopener">네이버 지도에서 길찾기</a></div></section>
-
-<section class="sec" id="ask"><p class="no">04</p><h2>예약·문의</h2><form onsubmit="alert('시안 화면입니다. 실제 접수는 연결 후 동작합니다.');return false">
-<p>이름과 연락처를 남기시면 진료시간 안에 병원에서 연락드립니다.</p>
-<label>이름</label><input placeholder="홍길동">
-<label>연락처</label><input type="tel" placeholder="010-0000-0000">
-<label>희망 날짜·문의 내용</label><textarea placeholder="예) 토요일 오전 방문 가능할까요?"></textarea>
-<div class="agree"><input type="checkbox"><span>문의 응대를 위한 개인정보(이름·연락처) 수집·이용에 동의합니다.</span></div>
-<button>문의 보내기</button></form></section>
-<div class="legal"><b>강북제일의원</b> · 서울 강북구 도봉로 128 2·3층 · 대표전화 02-6225-9936<br>
-의료광고 심의 기준에 맞춰 검수 후 게시합니다.<br>이 화면은 네이버 플레이스 등 공개 정보로 만든 비공개 시안입니다. 제작 밸리에이아이</div>
+<div class="logo"><span class="sq"><i></i><i></i><i></i><i></i></span><b>강북제일의원</b><small>가정의학과 · 내과 · 정형외과 · 신경과 · 이비인후과 · 비뇨의학과</small></div>
+<section class="head"><p class="eb" style="margin:0;font-size:11px;color:var(--c)">FAMILY MEDICINE · MIA</p>
+<h1>가정의학과 전문의가<br><b>가까이서</b> 진료합니다</h1>
+<p>가정의학과<i>·</i>내과<i>·</i>정형외과<i>·</i>신경과<i>·</i>이비인후과<i>·</i>비뇨의학과</p></section>
+<div class="cards">
+<div class="card"><span class="eb">CLINIC HOURS</span><h2>진료 안내</h2><h3>진료시간</h3><p>· <span class="tbd">확인 후 기입</span></p><a class="big" href="tel:0262259936">02-6225-9936</a><a class="btn" href="tel:0262259936">전화하기 <span>→</span></a></div>
+<div class="card"><span class="eb">LOCATION</span><h2>오시는 길</h2><h3>미아역 4번 출구</h3><p>· 약 620m</p><span class="big">도봉로 128</span><a class="btn c" href="https://m.place.naver.com/hospital/1774647411/location" target="_blank" rel="noopener">길찾기 <span>→</span></a></div>
 </div>
-<nav class="dock"><div><a class="c" href="tel:0262259936">전화하기</a><a class="r" href="https://m.place.naver.com/hospital/1774647411/location" target="_blank" rel="noopener">길찾기</a></div></nav>
+<div class="band"><div class="flo"><span>2F</span><span>3F</span></div><p class="bn">서울 강북구 도봉로 128, 2층과 3층</p>
+<div class="rows"><div><b>진료시간</b><span class="tbd">확인 후 기입</span></div><div><b>대표전화</b><span>02-6225-9936</span></div></div></div>
+
+<section class="sec" id="dept"><span class="eb">DEPARTMENTS</span><h2>강북제일의원 <b>진료과목</b></h2><p class="lead">건강보험심사평가원에 등록된 진료과목입니다.</p>
+<div class="depts">
+<div><em>01</em><b>가정의학과</b><span>전문의 1명</span></div>
+<div><em>02</em><b>내과</b><span>진료과목 등록</span></div>
+<div><em>03</em><b>정형외과</b><span>진료과목 등록</span></div>
+<div><em>04</em><b>신경과</b><span>진료과목 등록</span></div>
+<div><em>05</em><b>이비인후과</b><span>진료과목 등록</span></div>
+<div><em>06</em><b>비뇨의학과</b><span>진료과목 등록</span></div>
+</div></section>
+
+<section class="sec" id="eq"><span class="eb">EQUIPMENT</span><h2>병원에서 바로 하는 <b>검사 장비</b></h2>
+<div class="eq"><div>일반 엑스선 촬영장치<span>1대</span></div><div>골밀도 검사기<span>1대</span></div></div>
+<p class="lead" style="text-align:left;font-size:11.5px;color:var(--sub)">건강보험심사평가원 특수진료장비 정보 기준</p></section>
+
+<section class="sec" id="hours"><span class="eb">LOCATION &amp; HOURS</span><h2>진료시간 및 <b>오시는 길</b></h2><p class="lead">강북제일의원을 편하게 찾아오실 수 있도록 안내해 드립니다.</p>
+<div class="hcard"><h3>진료시간 안내</h3>
+<div class="hrow on"><b>월 · 화 · 수 · 목 · 금</b><span class="tbd">확인 후 기입</span></div>
+<div class="hrow"><b>토요일</b><span class="tbd">확인 후 기입</span></div>
+<div class="hrow"><b>점심시간</b><span class="tbd">확인 후 기입</span></div>
+<div class="hrow off"><b>휴진</b><span class="tbd">확인 후 기입</span></div>
+<p class="note">네이버 플레이스에 진료시간이 아직 등록되어 있지 않습니다. 병원에서 확인해 주시면 채워 넣습니다.</p></div>
+<div class="hcard"><h3>오시는 길 &amp; 주차</h3>
+<dl class="loc"><dt>주소</dt><dd>서울 강북구 도봉로 128, 2·3층 (미아동)</dd>
+<dt>지하철</dt><dd><small>4호선</small>미아역 4번 출구에서 약 620m</dd>
+<dt>주차안내</dt><dd><span class="tbd">확인 후 기입</span></dd></dl>
+<div class="mapbtn"><a href="https://m.place.naver.com/hospital/1774647411/location" target="_blank" rel="noopener">네이버 지도</a><a href="https://map.kakao.com/link/search/%EA%B0%95%EB%B6%81%EC%A0%9C%EC%9D%BC%EC%9D%98%EC%9B%90" target="_blank" rel="noopener">카카오맵</a></div></div></section>
+
+<section class="sec" id="ask"><span class="eb">CONTACT</span><h2>전화가 어려우시면 <b>문의 남기기</b></h2>
+<form onsubmit="alert('시안 화면입니다. 실제 접수는 연결 후 동작합니다.');return false">
+<label>이름</label><input placeholder="홍길동"><label>연락처</label><input type="tel" placeholder="010-0000-0000"><label>문의 내용</label><textarea placeholder="예) 토요일에도 진료하시나요?"></textarea>
+<div class="agree"><input type="checkbox"><span>문의 응대를 위한 개인정보(이름·연락처) 수집·이용에 동의합니다.</span></div><button>문의 보내기</button></form></section>
+
+<footer class="legal"><b>강북제일의원</b> · 서울 강북구 도봉로 128 2·3층 · 대표전화 02-6225-9936<br>의료광고 심의 기준에 맞춰 검수 후 게시합니다.<br>이 화면은 네이버 플레이스·건강보험심사평가원 등 공개 정보로 만든 비공개 시안입니다. 제작 밸리에이아이</footer>
+</div>
+<nav class="dock"><div><a href="tel:0262259936">전화하기 <span>→</span></a><a href="https://m.place.naver.com/hospital/1774647411/location" target="_blank" rel="noopener">길찾기 <span>→</span></a></div></nav>
 </body></html>
