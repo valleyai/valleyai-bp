@@ -1,0 +1,105 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=390,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>[상호] 모바일 시안</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>:root{--ink:#1A1D21;--ink2:#33383E;--bg:#F5F5F3;--soft:#ECECE8;--line:#DADAD5;--mute:#62676D;--acc:#E05A28;--accink:#fff;--acc2:#C8481A;--hdbg:#F5F5F3;--hdink:#1A1D21;--hdline:#DADAD5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Pretendard,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;background:var(--bg);color:var(--ink);letter-spacing:-0.02em;width:390px;margin:0 auto;font-feature-settings:'tnum'}
+a{color:inherit;text-decoration:none}
+.hd{height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;background:var(--hdbg);color:var(--hdink);position:sticky;top:0;z-index:5;border-bottom:1px solid var(--hdline)}
+.hd b{font-size:17px;font-weight:800;letter-spacing:-0.04em;display:block;line-height:1.1}
+.hd small{font-size:11px;opacity:.7;font-weight:500}
+.hd .tel{font-size:13px;font-weight:700;border:1.5px solid currentColor;border-radius:4px;padding:6px 10px;font-variant-numeric:tabular-nums}
+.hero{position:relative;height:440px;overflow:hidden;background:#222}
+.hero img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,18,.05) 20%,rgba(8,12,18,.88) 78%)}
+.hero .tx{position:absolute;left:20px;right:20px;bottom:24px;color:#fff}
+.kick{display:inline-block;font-size:12px;font-weight:700;padding:5px 8px;background:var(--acc);color:var(--accink);border-radius:2px;margin-bottom:12px}
+.hero h1{font-size:29px;line-height:1.28;font-weight:800;letter-spacing:-0.045em}
+.hero p{font-size:14px;line-height:1.6;color:rgba(255,255,255,.82);margin-top:10px}
+.cta{padding:16px 16px 6px;background:var(--bg);display:grid;gap:8px}
+.cta a{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-radius:6px}
+.cta .p{background:var(--acc);color:var(--accink)}
+.cta .s{background:#fff;border:1.5px solid var(--ink);color:var(--ink)}
+.cta em{font-style:normal;font-size:11px;font-weight:600;opacity:.8;display:block;margin-bottom:2px}
+.cta strong{font-size:19px;font-weight:800;letter-spacing:-0.03em}
+.cta .ar{font-size:20px;font-weight:700}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin:14px 16px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.facts div{padding:14px 4px 12px;text-align:center;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font-size:22px;font-weight:800;letter-spacing:-0.04em;color:var(--ink)}
+.facts b i{font-style:normal;font-size:13px;font-weight:700;margin-left:1px}
+.facts span{font-size:11.5px;color:var(--mute);font-weight:500}
+.sec{padding:36px 18px 6px}
+.eb{font-size:12px;font-weight:800;color:var(--acc2);letter-spacing:0.02em;display:flex;align-items:center;gap:6px;margin-bottom:8px}
+.eb:before{content:'';width:14px;height:2px;background:var(--acc2)}
+.sec h2{font-size:23px;line-height:1.32;font-weight:800;letter-spacing:-0.045em}
+.sec .lead{font-size:14px;color:var(--mute);line-height:1.6;margin-top:8px}
+.rows{margin-top:16px;border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:34px 1fr;gap:4px;padding:14px 0;border-bottom:1px solid var(--line)}
+.row .n{font-size:13px;font-weight:800;color:var(--acc2);padding-top:2px}
+.row b{font-size:16px;font-weight:700;display:block;letter-spacing:-0.03em}
+.row span{font-size:13px;color:var(--mute);line-height:1.55;display:block;margin-top:3px}
+.steps{margin-top:18px;position:relative}
+.st{display:grid;grid-template-columns:40px 1fr;gap:12px;padding-bottom:20px;position:relative}
+.st:before{content:'';position:absolute;left:19px;top:36px;bottom:0;width:1.5px;background:var(--line)}
+.st:last-child:before{display:none}
+.st .c{width:38px;height:38px;border:1.5px solid var(--ink);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;background:var(--bg)}
+.st b{font-size:16px;font-weight:700;display:block;padding-top:8px}
+.st span{font-size:13px;color:var(--mute);line-height:1.55;display:block;margin-top:4px}
+.st img{width:100%;height:150px;object-fit:cover;border-radius:4px;margin-top:10px;display:block}
+.case{margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.case .ph{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:110px 110px;gap:2px}
+.case .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.case .ph img:first-child{grid-row:1/3}
+.case .bd{padding:14px 16px 16px}
+.case .tt{font-size:16px;font-weight:800;letter-spacing:-0.03em}
+.case dl{display:grid;grid-template-columns:44px 1fr;row-gap:7px;margin-top:10px;font-size:13px;line-height:1.5}
+.case dt{color:var(--mute);font-weight:600}
+.case .src{font-size:11px;color:var(--mute);margin-top:12px}
+.box{margin:16px 0 0;padding:16px;background:var(--soft);border-left:3px solid var(--acc2);border-radius:2px}
+.box b{font-size:15px;font-weight:800;display:block}
+.box p{font-size:13px;line-height:1.6;margin-top:6px;color:var(--ink2)}
+.feed{margin:14px 16px 0;background:var(--ink);color:#fff;border-radius:6px;padding:12px 14px}
+.feed .h{display:flex;justify-content:space-between;font-size:12px;font-weight:700;opacity:.85}
+.feed .h i{font-style:normal;color:var(--acc)}
+.feed ul{list-style:none;margin-top:8px}
+.feed li{display:flex;justify-content:space-between;font-size:12.5px;padding:6px 0;border-top:1px solid rgba(255,255,255,.12)}
+.feed li em{font-style:normal;font-weight:700;color:var(--acc)}
+.feed .ft{font-size:10.5px;opacity:.55;margin-top:6px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:16px}
+.g2 img{width:100%;height:170px;object-fit:cover;border-radius:4px;display:block}
+.g2 p{font-size:12px;color:var(--mute);margin-top:5px}
+.rv{margin-top:16px;display:grid;gap:8px}
+.rv div{background:#fff;border:1px solid var(--line);border-radius:6px;padding:13px 14px;font-size:13.5px;line-height:1.6}
+.rv i{display:block;font-style:normal;font-size:11.5px;color:var(--mute);margin-top:6px}
+.award{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:center;margin-top:16px}
+.award img{width:120px;height:90px;object-fit:cover;border-radius:4px}
+.award b{font-size:15px;font-weight:800;display:block}.award span{font-size:12.5px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chips span{font-size:13px;font-weight:600;padding:8px 11px;border:1px solid var(--line);background:#fff;border-radius:3px}
+.form{margin:36px 0 0;padding:28px 18px 24px;background:var(--ink);color:#fff}
+.form h2{font-size:22px;font-weight:800;letter-spacing:-0.04em;line-height:1.35}
+.form .lead{font-size:13px;color:rgba(255,255,255,.7);margin-top:6px;line-height:1.55}
+.form label{display:block;font-size:12px;font-weight:700;margin:16px 0 6px;color:rgba(255,255,255,.85)}
+.form .in{height:46px;border-radius:4px;background:#fff;color:#9aa1a9;font-size:14px;display:flex;align-items:center;padding:0 14px}
+.form .opt{display:flex;flex-wrap:wrap;gap:6px}
+.form .opt span{font-size:13px;padding:9px 11px;border:1px solid rgba(255,255,255,.3);border-radius:3px}
+.form .opt span.on{background:var(--acc);color:var(--accink);border-color:var(--acc);font-weight:700}
+.form .up{height:64px;border:1.5px dashed rgba(255,255,255,.4);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:13px;color:rgba(255,255,255,.8)}
+.form .sb{margin-top:20px;height:52px;border-radius:5px;background:var(--acc);color:var(--accink);font-size:16px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.form .nt{font-size:12px;color:rgba(255,255,255,.65);margin-top:10px;text-align:center}
+.foot{padding:20px 18px 90px;font-size:11.5px;color:var(--mute);line-height:1.7;background:var(--bg)}
+.foot b{color:var(--ink);font-size:13px}
+.foot .mk{margin-top:10px;font-size:10.5px;opacity:.7}
+.bar{position:sticky;bottom:0;display:grid;grid-template-columns:1fr 1.25fr;gap:6px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);z-index:6}
+.bar a{height:48px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800}
+.bar .t{border:1.5px solid var(--ink);color:var(--ink)}
+.bar .q{background:var(--acc);color:var(--accink)}
+.phd{background:repeating-linear-gradient(135deg,#e6e8eb 0 10px,#eceef1 10px 20px);display:flex;align-items:center;justify-content:center;color:#7d848c;font-size:13px;font-weight:600}
+</style></head><body><header class="hd"><div><b>[상호]</b><small>[지역] 누수 · 설비 · 하수구</small></div><a class="tel" href="tel:[대표번호]">[대표번호]</a></header><section class="hero"><div class="phd" style="height:100%">현장 사진</div><div class="sh"></div><div class="tx"><span class="kick">[지역] 누수 · 막힘</span><h1>[핵심 약속 한 줄,<br>예: 원인 확인 후 작업합니다]</h1><p>[강점 1] · [강점 2]. 현장 사진 1장이면 먼저 확인해 드립니다.</p></div></section><div class="cta"><a class="p" href="tel:[대표번호]"><div><em>지금 상담</em><strong>[대표번호]</strong></div><span class="ar">→</span></a><a class="s" href="#q"><div><em>통화가 어려우면</em><strong>증상 사진 보내기</strong></div><span class="ar">→</span></a></div><div class="facts"><div><b>[숫자]</b><span>[출동 기준]</span></div><div><b>[숫자]</b><span>[A/S 기간]</span></div><div><b>[숫자]</b><span>[누적 현장]</span></div></div><section class="sec"><div class="eb">서비스</div><h2>[업체가 하는 일]</h2><div class="rows"><div class="row"><div class="n">01</div><div><b>누수 탐지</b><span>[탐지 방식]</span></div></div><div class="row"><div class="n">02</div><div><b>하수구 · 배관 막힘</b><span>[장비]</span></div></div><div class="row"><div class="n">03</div><div><b>수전 · 보일러 배관</b><span>[범위]</span></div></div></div></section><section class="sec"><div class="eb">최근 현장</div><h2>[지역] [건물] 현장</h2><div class="case"><div class="ph"><div class="phd">현장 사진</div><div class="phd">현장 사진</div><div class="phd">현장 사진</div></div><div class="bd"><div class="tt">[날짜] · [건물 유형]</div><dl><dt>증상</dt><dd>[ ]</dd><dt>원인</dt><dd>[ ]</dd><dt>조치</dt><dd>[ ]</dd></dl><div class="src">[출처]</div></div></div></section><section class="form" id="q"><h2>전화가 어려우면<br>남겨 주세요</h2><p class="lead">[회신 기준 시간] 안에 연락드립니다.</p>
+<label>주소 (동까지)</label><div class="in">예) [지역] [동]</div>
+<label>어떤 증상인가요</label><div class="opt"><span class="on">누수</span><span class="">막힘</span><span class="">역류</span><span class="">악취</span></div>
+<label>사진 (선택)</label><div class="up">증상 사진 올리기 · 최대 3장</div>
+<label>연락받을 번호</label><div class="in">010-0000-0000</div>
+<div class="sb">상담 남기기</div><p class="nt">남겨 주신 문의는 사장님 휴대폰으로 바로 알림이 갑니다</p></section><footer class="foot"><b>[상호]</b><br>[대표자] · [사업자번호] · [대표번호]<div class="mk">모바일 시안 · 사진과 문구는 업체 제공 자료 기준 · 제작 밸리에이아이</div></footer><nav class="bar"><a class="t" href="tel:[대표번호]">전화하기</a><a class="q" href="#q">상담 남기기</a></nav></body></html>
