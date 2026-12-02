@@ -1,2 +1,4 @@
 User-agent: *
 Disallow: /siane/
+
+Sitemap: https://valleyai.github.io/valleyai-bp/guide/sitemap.xml
