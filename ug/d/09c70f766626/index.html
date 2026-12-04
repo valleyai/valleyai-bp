@@ -24,7 +24,7 @@ form[hidden],[hidden]{display:none!important}button.go{padding:10px 16px;border:
 <div class="tabs"><button class="tab on" data-f="up">앞으로</button><button class="tab" data-f="past">올라간 것</button><button class="tab" data-f="all">전체</button></div>
 <div id="list"></div><div class="log" id="log"></div></div></div>
 <script>
-const CH={instagram:'인스타',threads:'스레드'},ST={done:'게시됨',error:'오류',missed:'놓침'},KIND={reel:'릴스',carousel:'캐러셀',images:'사진',text:'글'};
+const CH={instagram:'인스타',threads:'스레드'},ST={done:'게시됨',error:'오류',missed:'놓침',skipped:'건너뜀'},KIND={reel:'릴스',carousel:'캐러셀',images:'사진',text:'글'};
 const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 async function open_(pw){
   const e=await (await fetch('data.json?t='+Date.now())).json();
@@ -38,7 +38,7 @@ for(const it of its){const d=it.at.slice(0,10);if(d!==last){h+=`<div class="day"
 const pills=it.channels.map(c=>{const s=it.st[c]||{};if(!s.state)return `<span class="p">${CH[c]} ${it.at<now?'게시 대기 중':'예정'}</span>`;const lab=`${CH[c]} ${ST[s.state]||s.state}${s.at?' '+s.at.slice(-5):''}`;return s.url?`<a class="p ${s.state}" href="${s.url}" target="_blank">${lab}</a>`:`<span class="p ${s.state}" title="${(s.error||s.note||'').replace(/"/g,'')}">${lab}</span>`}).join('');
 h+=`<div class="it">${it.thumb?`<img class="th" src="data:image/jpeg;base64,${it.thumb}">`:'<div class="th"></div>'}<div><div class="tt">${it.title||it.id}</div><div class="sub">${it.at.slice(11)} · ${KIND[it.kind]||it.kind}</div><div class="pills">${pills}</div></div></div>`}
 document.getElementById('list').innerHTML=h||'<p class="sub">항목 없음</p>'}
-function show(){const now=kst();let up=0,done=0,err=0;for(const it of D.items)for(const c of it.channels){const s=(it.st[c]||{}).state;if(!s)up++;else if(s==='done')done++;else err++}
+function show(){const now=kst();let up=0,done=0,err=0;for(const it of D.items)for(const c of it.channels){const s=(it.st[c]||{}).state;if(!s)up++;else if(s==='done')done++;else if(s!=='skipped')err++}
 const nx=D.items.find(it=>it.channels.some(c=>!(it.st[c]||{}).state)&&it.at>=now);
 document.getElementById('meta').textContent=`게시기 마지막 실행: ${D.run} · KST 08~24시 20분마다 · 인스타 하루 4개·2시간 간격`;
 document.getElementById('stats').innerHTML=`<div><b>${up}</b><span>남은 게시(채널별)</span></div><div><b>${done}</b><span>게시됨</span></div><div><b>${err}</b><span>오류·놓침</span></div><div><b>${nx?nx.at.slice(5).replace('T',' '):'-'}</b><span>다음 게시</span></div>`;
