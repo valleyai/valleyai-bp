@@ -40,15 +40,15 @@ let ind='shop';document.querySelectorAll('#ind button').forEach(b=>b.onclick=()=
 document.querySelectorAll('input').forEach(i=>i.onchange=calc);
 const K=id=>`https://kmong.com/gig/${id}`;
 function calc(){const pg=document.querySelector('input[name=pg]:checked').value,f=form.checked,a=admin.checked,bt=bot.checked,g=geo.checked,c=care.checked;let items=[],lo=0,hi=0;
-if(ind==='clinic'){ if(pg==='one'&&!f&&!a){items.push(['병원·법무·세무 홈페이지 (기본)',9.9,9.9,788476]);} else if(pg==='multi'&&(f||a)){items.push(['병원·법무·세무 홈페이지 (프리미엄)',229,229,788476]);} else {items.push(['병원·법무·세무 홈페이지 (스탠다드)',99,99,788476]);} }
-else { if(pg==='one'&&!a){items.push(['가게 홈페이지 3일 제작 (1페이지)',19.9,29.9,869862]);} else if(pg==='multi'&&(f&&a)){items.push(['가게 홈페이지 (프리미엄)',99,99,869862]);} else {items.push(['가게 홈페이지 (스탠다드)',59,59,869862]);} }
-if(bt) items.push(['AI 상담 챗봇 (데모~스탠다드)',9.9,59,843617]);
-if(g) items.push(['AI 검색 노출 점검·정비',4.9,29,843636]);
-items.forEach(i=>{lo+=i[1];hi+=i[2]});
+const HP=ind==='clinic'?'병원·법무·세무 홈페이지 + 24시간 문의 접수':'홈페이지 제작 + 24시간 문의 접수';
+if(pg==='one'&&!f&&!a){items.push([HP+' (메인 시안)',9.9,9.9,788476]);} else if(pg==='multi'&&(f||a)){items.push([HP+' (프리미엄)',229,229,788476]);} else {items.push([HP+' (디럭스)',99,99,788476]);}
+if(bt) items.push(['AI 상담 접수 (흩어진 문의를 한 화면에서 관리)',14.9,149,843640]);
+if(g) items.push(['AI 검색 정비 (홈페이지 상담 때 함께 견적)',null,null,788476]);
+items.forEach(i=>{lo+=i[1]||0;hi+=i[2]||0});
 let careTxt=c?(ind==='clinic'?'월 관리 50만 원':'월 관리 30만 원'):'';
 const fmt=v=>(Math.round(v*10)/10).toLocaleString('ko-KR')+'만 원';
-res.innerHTML=`<p class="muted">예상 범위 (첫 제작)</p><p class="big">${lo===hi?fmt(lo):fmt(lo)+' ~ '+fmt(hi)}</p>${careTxt?`<p>+ ${careTxt}</p>`:''}<h3>맞는 패키지</h3>`+items.map(i=>`<p>· <a href="${K(i[3])}">${i[0]}</a> <span class="muted">${i[1]===i[2]?fmt(i[1]):fmt(i[1])+'~'+fmt(i[2])}</span></p>`).join('')+(ind==='shop'&&pg==='one'&&!a?'<p class="muted">19.9만 원은 첫 고객 3곳 런칭가, 이후 29.9만 원</p>':'')+(bt?'<p class="muted">챗봇 프리미엄(129만 원)은 연동 범위가 넓을 때</p>':'')+(g?'<p class="muted">AI 검색 프리미엄(99만 원)과 월 재측정(9.9만 원)은 별도</p>':'');}
+res.innerHTML=`<p class="muted">예상 범위 (첫 제작)</p><p class="big">${lo===hi?fmt(lo):fmt(lo)+' ~ '+fmt(hi)}</p>${careTxt?`<p>+ ${careTxt}</p>`:''}<h3>맞는 패키지</h3>`+items.map(i=>`<p>· <a href="${K(i[3])}">${i[0]}</a> <span class="muted">${i[1]==null?'상담 후 견적':i[1]===i[2]?fmt(i[1]):fmt(i[1])+'~'+fmt(i[2])}</span></p>`).join('')+(bt?'<p class="muted">AI 분류·요약 알림까지 넣는 프리미엄(249만 원)은 범위가 넓을 때</p>':'');}
 calc();
 </script>
 </main>
-<footer><div class="w"><p>밸리에이아이 · 가게·병원 홈페이지와 AI 챗봇 · info@valleyai.kr</p><p style="margin-top:8px"><a href="https://litt.ly/valleyai">무료 시안 신청</a><a href="https://kmong.com/gig/869862">크몽</a><a href="https://www.instagram.com/official.valleyai/">인스타 @official.valleyai</a></p></div></footer></body></html>
+<footer><div class="w"><p>밸리에이아이 · 가게·병원 홈페이지와 AI 챗봇 · info@valleyai.kr</p><p style="margin-top:8px"><a href="https://litt.ly/valleyai">무료 시안 신청</a><a href="https://kmong.com/gig/788476">크몽</a><a href="https://www.instagram.com/official.valleyai/">인스타 @official.valleyai</a></p></div></footer></body></html>
